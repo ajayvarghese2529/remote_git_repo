@@ -1,4 +1,4 @@
 Line A (local initial)
 Line Local Change
 Line B (from GitHub)
-
+Line C (added from VS Code)
