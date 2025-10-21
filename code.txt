@@ -1,2 +1,4 @@
 Line A (local initial)
 Line Local Change
+Line B (from GitHub)
+
