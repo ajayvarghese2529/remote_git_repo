@@ -1,1 +1,2 @@
 Line A (local initial)
+Line Local Change
